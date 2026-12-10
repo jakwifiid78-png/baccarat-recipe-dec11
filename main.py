@@ -1,4 +1,4 @@
-"""Baccarat Rouge 540 home recipe: one short recipe to /output/entry.txt."""
+"""Baccarat Rouge 540 home recipe — one short recipe to /output/entry.txt."""
 import os
 
 ENTRY = """BR540-inspired home blend (original, from public notes; 10 ml, ~15%)
